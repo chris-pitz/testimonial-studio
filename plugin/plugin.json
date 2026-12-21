@@ -1,0 +1,6 @@
+{
+  "name": "testimonial-studio",
+  "version": "0.2.2",
+  "description": "Testimonial-Studio für Beleuchtungs-Referenzprojekte in vier Schritten: 1 Start und Auswahl (referenz-paket), 2 Faktenblatt und Persona-Texte (projektbericht-varianten), 3 LinkedIn-Posts je Persona (social-posts), 4 Prüfung gegen das Faktenblatt mit eigenem Prüf-Agenten (derivate-pruefung). Gestartet wird nur Schritt 1 mit /testimonial-studio:referenz-paket, die anderen laufen daraus.",
+  "keywords": ["referenzprojekt", "beleuchtung", "persona", "linkedin", "pruefung", "testimonial"]
+}
