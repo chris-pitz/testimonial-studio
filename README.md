@@ -46,8 +46,10 @@ skill/                            die Skill-Ordner (offener Agent-Skills-Standar
   derivate-pruefung/
 plugin/                           Quelle des Claude-Plugins (plugin.json, Prüf-Agent, Anleitung zum Ausprobieren)
 werkzeuge/paket_bauen.py          baut Skill-ZIPs und das Plugin nach dist/
-tests/                            fünf Testeingaben, Prüfskripte und ihre Tests
+tests/                            fünf Testeingaben, Prüfskripte und ihre Tests, Testprotokolle (protokolle/, start/)
+beispiele/v2/                     fünf Beispielausgaben (Lauf 6, Version 2.0)
 docs/klon-bauen.md                Anleitung für Länder-Klone (Konzept)
+docs/projektbeschreibung-lang.md  Projektbeschreibung, ausführliche Fassung
 CHANGELOG.md                      Versionen
 ```
 
@@ -69,7 +71,7 @@ Am einfachsten mit dem Plugin: `testimonial-studio-plugin.zip` enthält den Ordn
 
 ## Testen
 
-Jede Testeingabe läuft in einer frischen Sitzung, die kein Soll sieht. `tests/pruefskript.py` prüft Wortzahlen und Zahlen ohne Fundstelle der Webtexte, `tests/derivate_pruefskript.py` Zeichen, Hashtags und Zahlen der Posts. Die Skripte und das Bauskript sind mit pytest getestet: `python3 -m pytest tests`. Soll-Dateien, Testprotokolle und Beispielausgaben der Entwicklung liegen nicht in diesem Repo.
+Jede Testeingabe läuft in einer frischen Sitzung, die kein Soll sieht. `tests/pruefskript.py` prüft Wortzahlen und Zahlen ohne Fundstelle der Webtexte, `tests/derivate_pruefskript.py` Zeichen, Hashtags und Zahlen der Posts. Die Skripte und das Bauskript sind mit pytest getestet: `python3 -m pytest tests`. Die Nachweise der Entwicklung liegen im Repo: fünf vollständige Beispielausgaben der Version 2.0 in `beispiele/v2/` (Webtexte, Faktenblatt und Prüfteile je Eingabe) und die Testprotokolle in `tests/protokolle/` und `tests/start/`. Die Soll-Dateien der Entwicklung liegen nicht in diesem Repo.
 
 ## Anonymisierung
 

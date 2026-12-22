@@ -47,7 +47,7 @@
 
 **Wie wird gepflegt?**
 - Jede Änderung bekommt eine Versionsnummer und einen Eintrag im Änderungsprotokoll (`CHANGELOG.md`).
-- Vor jeder neuen Version laufen die Testeingaben erneut, jede in einer frischen Sitzung. Die Ausgabe wird mit dem Soll verglichen und mit den Prüfskripten nachgezählt (Regressionstest, siehe `tests/README.md`). Erst dann wird neu verteilt.
+- Vor jeder neuen Version laufen die Testeingaben erneut, jede in einer frischen Sitzung. Die Ausgabe wird mit dem Soll verglichen und mit den Prüfskripten nachgezählt (Regressionstest). Erst dann wird neu verteilt.
 - Referenzwerte mit dem Status „zu prüfen“ bleiben im Prüfteil als ungeprüft gekennzeichnet, bis die Fachberatung sie bestätigt.
 
 **Länder-Ableitungen (Ausblick):** Eine Länder-Persona ist eine eigene Datei mit derselben Struktur wie die Kern-Persona. Das Land darf Steckbrief, Tonalität und Beispiele anpassen. Checkliste, Prüffragen und die Regel „keine erfundenen Fakten“ bleiben unverändert. Wie ein Klon für ein Land gebaut wird (Konzept, nicht getestet): `docs/klon-bauen.md`. Ein eigener Schreib-Agent ist dafür nicht vorgesehen.
@@ -122,8 +122,8 @@ Kein Text wird ohne menschliche Prüfung veröffentlicht. Die Tests belegen, war
 ## 9. Was umgesetzt ist und was Konzept bleibt
 
 **Umgesetzt:**
-- `projektbericht-varianten` 2.1: Testimonial-Webtexte und interner Prüfteil (seit 2.0), Tonalitätsdatei (seit 2.1); fünf Testeingaben. Protokolle: Version 1.0–1.2 (Läufe 1–3) in `tests/protokolle/`, Version 2.0 und 2.1 (Läufe 4–10) in `tests/protokolle/v2/`.
-- Skill-Kette Ausbaustufe 1: `referenz-paket`, `social-posts`, `derivate-pruefung`, getestet mit Fehlerfällen, Soll-Dateien und Startfällen S1–S5; Social-Posts und Prüfberichte zu den Testeingaben 01–04 (`tests/protokolle/kette/`).
+- `projektbericht-varianten` 2.1: Testimonial-Webtexte und interner Prüfteil (seit 2.0), Tonalitätsdatei (seit 2.1); fünf Testeingaben. Zehn Testläufe; die Protokolle der Läufe 6 bis 10 liegen unter `tests/protokolle/v2/`, die Beispielausgaben (Lauf 6) unter `beispiele/v2/`.
+- Skill-Kette Ausbaustufe 1: `referenz-paket`, `social-posts`, `derivate-pruefung`, getestet mit Fehlerfällen, Soll-Dateien und fünf Startfällen; Regression von Social-Posts und Prüfung mit den Webtexten der Version 2.1.
 - Plugin `testimonial-studio` 0.2.2 gebaut (bis 0.1.0 `referenz-kette`; Skills im Plugin nummeriert 1 bis 4, die Nummern setzt das Bauskript); Bauskript und Prüfskripte mit automatischen Tests. Das Plugin ist in Claude installiert und getestet, auch der Weg über den Prüf-Agenten.
 
 **Konzept:** Betrieb in Copilot, Pilot, Freigabeprozess, rechtliche Freigabe, weitere Derivate, Einführung im Team, Länder-Ableitungen. Diese Teile sind geplant, aber nicht erprobt.

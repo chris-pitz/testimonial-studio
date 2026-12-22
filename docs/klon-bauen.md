@@ -32,7 +32,7 @@ Ein Klon ist eine Kopie der Skill-Ordner, in der nur die landesspezifischen Date
 6. **Namen und Verweise prüfen.** Die Skills verweisen aufeinander (`referenz-paket` ruft die anderen Skills auf). Im Klon müssen diese Verweise auf die Klon-Namen zeigen, sonst ruft der Klon die deutschen Skills auf.
 7. **Grenzwerte gleich halten.** `grenzen.md` in `social-posts` und die Kopie in `derivate-pruefung` müssen im Klon übereinstimmen. Das Bauskript prüft diesen Abgleich bisher nur für das Original.
 8. **Bauen.** `werkzeuge/paket_bauen.py` baut bisher ein Plugin mit festen Namen (`SKILL_NAMEN`, `PLUGIN_NUMMERN`, `PLUGIN_NAME`). Für einen Klon braucht es ein eigenes Plugin, zum Beispiel `testimonial-studio-it`, mit eigener Nummerierung. Das Skript ist dafür noch nicht vorbereitet; die Änderung ist klein (Namen aus einer Einstellung lesen), aber nicht gebaut.
-9. **Testen.** Die Testeingaben laufen im Klon je in einer frischen Sitzung, ohne dass die Sitzung das Soll sieht (Testmethode in `tests/README.md`). Soll-Dateien und Prüfskripte sind auf Deutsch ausgelegt; vor dem Einsatz prüfen, ob Wort- und Zeichenzählung zur Landessprache passen.
+9. **Testen.** Die Testeingaben laufen im Klon je in einer frischen Sitzung, ohne dass die Sitzung das Soll sieht (Testmethode: eine frische Sitzung sieht nur den Skill und die Eingabe, nie das Soll). Soll-Dateien und Prüfskripte sind auf Deutsch ausgelegt; vor dem Einsatz prüfen, ob Wort- und Zeichenzählung zur Landessprache passen.
 10. **Freigeben.** Das Länder-Marketing gibt den Klon frei. Die Skill-Verantwortung des Originals prüft nur, dass die Regeln unverändert sind.
 
 ## Offene Entscheidung: Übersetzung oder direkt in der Landessprache

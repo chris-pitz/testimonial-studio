@@ -2,7 +2,7 @@
 
 Jede neue Version läuft vor der Freigabe mit allen Testeingaben (Regressionstest in frischen Sitzungen).
 
-Hinweis: Dieses Protokoll nennt an einigen Stellen Soll-Dateien, Testprotokolle und Beispielausgaben (`tests/soll/`, `tests/protokolle/`, `beispiele/`). Sie gehören zum Entwicklungsprojekt und liegen nicht in diesem öffentlichen Repo.
+Hinweis: Dieses Protokoll nennt an einigen Stellen Soll-Dateien (`tests/soll/`). Sie gehören zum Entwicklungsprojekt und liegen nicht in diesem öffentlichen Repo. Beispielausgaben (`beispiele/v2/`) und ausgewählte Testprotokolle (`tests/protokolle/`, `tests/start/`) liegen im Repo; die Ausgaben der Läufe 7 bis 10 nicht.
 
 ## Plugin 0.2.2 / projektbericht-varianten 2.1 – 21.12.2026
 
@@ -10,7 +10,7 @@ Anlass: Die Webtexte sollen werblicher klingen. Als Grundlage dienten sieben Pro
 
 - Neue Datei `references/tonalitaet.md` in `projektbericht-varianten`: Wortwahl, Satzbau und Aufbau (Grundton, Absatzaufbau mit Kernaussage zuerst, Technik vor Wirkung, Satzrhythmus, höchstens ein Bild, Überschriften, Stimmen, Superlative, Zahlen, Schluss). Grundregeln und Personas gehen vor.
 - `SKILL.md` (Dateiliste, „alle sieben Dateien“, Grundregel 6 mit Verweis) und die drei Persona-Dateien verweisen auf die Tonalitätsdatei. Lichtplanerin: Zwischenüberschriften als kurze Thesen. Architekt weiterhin ohne Zwischenüberschriften.
-- Plugin 0.2.2: enthält die neue Datei, sonst unverändert. 20 Tests.
+- Plugin 0.2.2: enthält die neue Datei, sonst unverändert. 35 Tests im ganzen Repo (davon 20 für das Bauskript).
 - Lauf 7 (volle Regression, Eingaben 01–05, frische Sitzungen): Zahlen, Längen, Aufbau, Rollen und Zuschreibung wie 2.0. Danach zwei Nachbesserungen an `tonalitaet.md` (Regeln 1, 2, 10: These nur aus dem Faktenblatt, einladende Schlussfrage an die Leser erlaubt, Befehle ausgeschlossen) und Lauf 8 mit allen fünf Eingaben: Zahlen, Längen und Rollen unverändert in Ordnung, Schluss mit Frage und Gesprächsangebot. Auffällig: die Schlussformel wiederholt sich. Deshalb Regel 10 mit wechselnden Angebotssätzen; Lauf 9: Schluss variiert, Zahlen in Ordnung, aber Lichtplanerin zu 03 (382) und 04 (337 Wörter) unter dem Rahmen 400–550 (Konflikt im Prüfteil benannt). Entscheidung der Skill-Verantwortung am 21.12.2026: Untergrenze der Lichtplanerin von 400 auf 330 Wörter gesenkt (Rahmen 330–550; `lichtplanerin.md`). Lauf 10 (nur Lichtplanerin 03 und 04, frische Sitzungen): 335 und 347 Wörter, im Rahmen, Zahlen ohne Fundstelle: keine.
 - Regression von `social-posts` und `derivate-pruefung` mit den 2.1-Webtexten: ein echter Fund (01 Elektroplaner: Begründung „deshalb“ ohne Rolle). Danach zwei Klarstellungen ohne Versionsänderung: `social-posts` Grundregel 4 (Begründungen „laut Projekttext“ nur mit Rolle) und `derivate-pruefung` Punkt 3 (Spitzenaussage aus Feld K mit Rolle fällt unter Punkt 4).
 - Startfälle A–E in frischen Sitzungen (Simulation) und ein echter Test im installierten Plugin: Der Prüf-Agent `derivate-pruefer` lief als eigener Agent, alle drei Posts freigabefähig.
@@ -22,7 +22,7 @@ Für den externen Prüfer: Das Plugin lässt sich ohne eigenen Projekttext auspr
 
 - Neuer Ordner `beispieleingaben/` im Plugin: die fünf Beispieltexte aus `tests/eingaben/` und `SO-TESTEST-DU.md` (Quelle `plugin/so-testest-du.md`) mit Installation, Aufruf, fünf Startfällen in Worten, Erklärung des Prüf-Agenten.
 - Keine Soll-Dateien, keine Startfall-Dateien und keine Ableitungen im Plugin; die Skills verweisen nicht auf den Ordner. Skill-Inhalte und Skill-Versionen unverändert.
-- `werkzeuge/paket_bauen.py`: `plugin_bauen` nimmt Beispielordner und Anleitung entgegen; der Bau bricht ab, wenn sie fehlen. 20 Tests (5 neu).
+- `werkzeuge/paket_bauen.py`: `plugin_bauen` nimmt Beispielordner und Anleitung entgegen; der Bau bricht ab, wenn sie fehlen. 20 Tests für das Bauskript (5 neu).
 - `plugin/README.md`: Abschnitte „Der Prüf-Agent“ und „Beispieleingaben und Anleitung“.
 
 ## Plugin 0.2.0 – 20.12.2026
